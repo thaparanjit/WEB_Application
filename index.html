@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>index_page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Ranjit Thapa</h1>
+        <p>Computer Engineer|Web Programming</p>
+        <nav>
+            <a href="#about">About</a>
+            <a href="#project">Projects</a>
+            <a href="Contact">Contacts</a>
+            <a href="registration.html">Register</a>
+        </nav>
+        <button id="theme-btn">Dark Mode</button>
+    </header>
+    <main>
+        <section id="about">
+            <h2>About Me</h2>
+            <div class="about">
+                <img src="images/profile.JPEG" alt="Profile Photo" width="100">
+                <div class="aboutText"
+                    <p>I am a software Engineer learning web development. This page is my first project</p>
+                    <h3>Skills</h3>
+                    <ul id="skill-list">
+                        <li>HTML</li>
+                        <li>CSS</li>
+                        <li>Python</li>
+                    </ul>
+                    <input id="skill-input" placeholder="New Skill">
+                    <button id="add-skill">Add SKill</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="project">
+            <h2>Projects</h2>
+            <div class ="cards">
+                <article>
+                    <h3>Project One</h3>
+                    <p>A short description of the first project</p>
+                    <a href="https://github.com/thaparanjit/FOD_PROJECT/blob/main/DIabetes_prediction.ipynb">Go to Project</a>
+                </article>
+                <article>
+                    <h3>Project Two</h3>
+                    <p>A short description of the first project</p>
+                    <a href="https://github.com/thaparanjit/Computer_Graphics">Go to Project</a>
+                </article>
+                <article>
+                    <h3>Project Two</h3>
+                    <p>A short description of the first project</p>
+                    <a href="https://github.com/thaparanjit/Data_Science">Go to Project</a>
+                </article>
+            </div>
+        </section>
+
+        <section id="Contact">
+            <h2>Contact</h2>
+            <form action="#" method="post">
+                <label for="cname">Name</label>
+                <input type="text" id="cname" name="name" required>
+                <label for="cemail">Email</label>
+                <input type="email" id="cemail" name="email" required>
+                <label for="cmsg">Message</label>
+                <textarea id="cmsg" name="message" rows="4"></textarea>
+                <button type="submit">Send</button>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <p>&copy;.2006 Ranjit Thapa</p>
+    </footer>
+    
+    <script src="script.js"></script>
+</body>
+</html>
